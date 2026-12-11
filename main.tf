@@ -114,6 +114,7 @@ resource "azurerm_windows_virtual_machine" "win" {
   patch_mode                                             = "AutomaticByPlatform"
   patch_assessment_mode                                  = "AutomaticByPlatform"
   bypass_platform_safety_checks_on_user_schedule_enabled = true
+  disk_controller_type                                   = "NVMe" # v6 sizes (D2s_v6) only support NVMe
 
   os_disk {
     caching              = "ReadWrite"
@@ -148,6 +149,7 @@ resource "azurerm_linux_virtual_machine" "linux" {
   patch_mode                                             = "AutomaticByPlatform"
   patch_assessment_mode                                  = "AutomaticByPlatform"
   bypass_platform_safety_checks_on_user_schedule_enabled = true
+  disk_controller_type                                   = "NVMe" # v6 sizes (D2s_v6) only support NVMe
 
   os_disk {
     caching              = "ReadWrite"
