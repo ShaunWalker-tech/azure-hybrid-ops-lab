@@ -1,0 +1,4 @@
+# You normally don't edit this by hand. The setup block in README.md writes terraform.tfvars for you.
+subscription_id = "00000000-0000-0000-0000-000000000000"
+my_ip           = "203.0.113.10/32"
+admin_password  = "set-by-setup-block"
